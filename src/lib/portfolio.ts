@@ -1,6 +1,6 @@
 export const profile = {
   name: "Satyam Vishwakarma",
-  role: "Full Stack Developer",
+  role: "Web Developer",
   education: "Bachelor of Science in Information Technology",
   email: "sv3831641@gmail.com",
   github: "https://github.com/satyam7vishwakarma",
@@ -111,8 +111,8 @@ export const skillGroups = [
   {
     title: "Frontend Development",
     skills: [
-      "HTML5",
-      "CSS3",
+      "HTML",
+      "CSS",
       "JavaScript",
       "TypeScript",
       "React",

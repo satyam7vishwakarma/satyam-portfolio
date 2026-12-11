@@ -28,8 +28,8 @@ import {
 import { profile } from "@/lib/portfolio";
 
 const technologies = [
-  { name: "HTML5", Icon: FaHtml5, color: "#e34f26" },
-  { name: "CSS3", Icon: FaCss3Alt, color: "#38bdf8" },
+  { name: "HTML", Icon: FaHtml5, color: "#e34f26" },
+  { name: "CSS", Icon: FaCss3Alt, color: "#38bdf8" },
   { name: "JavaScript", Icon: FaJsSquare, color: "#f7df1e" },
   { name: "TypeScript", Icon: SiTypescript, color: "#3178c6" },
   { name: "React", Icon: FaReact, color: "#61dafb" },

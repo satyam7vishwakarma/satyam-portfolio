@@ -3,13 +3,13 @@ import "./globals.css";
 import "./premium.css";
 
 export const metadata: Metadata = {
-  title: "Satyam Vishwakarma | Full Stack Developer",
+  title: "Satyam Vishwakarma | Web Developer",
   description:
-    "B.Sc. IT graduate and Full Stack Developer. Explore my projects in e-commerce, inventory management, real-time communication and recruitment.",
+    "B.Sc. IT graduate and Web Developer. Explore my projects in e-commerce, inventory management, real-time communication and recruitment.",
   applicationName: "SATYAM.DEV",
   keywords: [
     "Satyam Vishwakarma",
-    "Full Stack Developer",
+    "Web Developer",
     "MERN Stack Developer",
     "React Developer",
     "Next.js Developer",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     icon: "/icon.svg",
   },
   openGraph: {
-    title: "Satyam Vishwakarma | Full Stack Developer",
+    title: "Satyam Vishwakarma | Web Developer",
     description:
       "Explore my full stack development projects and technical skills.",
     type: "website",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "Satyam Vishwakarma | Developer Portfolio",
     description:
-      "Full Stack Developer portfolio and featured projects.",
+      "Web Developer portfolio and featured projects.",
   },
 };
 

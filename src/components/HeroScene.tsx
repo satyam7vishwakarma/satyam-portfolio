@@ -1,6 +1,6 @@
 "use client";
 
-import { Component, useRef, type ReactNode } from "react";
+import { Component, useRef, useState, useEffect, type ReactNode } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
 import { Float, OrbitControls, Stars } from "@react-three/drei";
 import { useReducedMotion } from "motion/react";
@@ -27,14 +27,28 @@ class SceneBoundary extends Component<
 
 function SceneFallback() {
   return (
-    <div className="flex h-full items-center justify-center">
-      <div
-        className="flex h-48 w-48 items-center justify-center rounded-full border border-violet-400/40 bg-violet-600/10 text-5xl font-bold text-violet-300"
-        style={{
-          boxShadow: "0 0 100px rgba(139,92,246,.25)",
-        }}
-      >
-        {"</>"}
+    <div
+      aria-hidden="true"
+      className="relative flex h-full min-h-[300px] items-center justify-center overflow-hidden"
+    >
+      <div className="absolute h-64 w-64 rounded-full bg-violet-600/20 blur-[80px]" />
+
+      <div className="relative flex h-64 w-64 items-center justify-center sm:h-80 sm:w-80">
+
+        <div className="absolute inset-0 rounded-full border border-violet-400/30 motion-safe:animate-[spin_24s_linear_infinite]">
+          <span className="absolute left-1/2 top-0 h-3 w-3 rounded-full bg-violet-400 shadow-[0_0_20px_#8b5cf6]" />
+        </div>
+
+        <div className="absolute inset-7 rotate-45 rounded-[35%] border border-cyan-400/30 motion-safe:animate-[spin_18s_linear_infinite_reverse]" />
+
+        <div className="absolute inset-14 rounded-full border border-violet-300/30" />
+
+        <div
+          className="relative flex h-36 w-36 items-center justify-center rounded-[40px] border border-violet-400/40 bg-gradient-to-br from-violet-600/40 to-cyan-500/10 text-5xl font-bold text-violet-200 shadow-[0_0_70px_rgba(139,92,246,0.4)] motion-safe:animate-pulse"
+        >
+          {"</>"}
+        </div>
+
       </div>
     </div>
   );
@@ -120,6 +134,26 @@ function Core({ reduced }: { reduced: boolean }) {
 
 export default function HeroScene() {
   const reduced = Boolean(useReducedMotion());
+  const [supported, setSupported] = useState(false);
+
+  useEffect(() => {
+    try {
+      const canvas = document.createElement("canvas");
+
+      const gl = canvas.getContext("webgl2");
+
+      if (gl && !gl.isContextLost()) {
+        gl.getExtension("WEBGL_lose_context")?.loseContext();
+        setSupported(true);
+      }
+    } catch {
+      setSupported(false);
+    }
+  }, []);
+
+  if (!supported) {
+    return <SceneFallback />;
+  }
 
   return (
     <SceneBoundary>

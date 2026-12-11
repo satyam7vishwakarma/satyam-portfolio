@@ -192,7 +192,7 @@ export default function Home() {
               </h1>
 
               <h2 className="mt-6 text-xl font-semibold text-slate-200 sm:text-3xl">
-                Full Stack Developer
+                Web Developer
               </h2>
 
               <p className="mt-5 max-w-xl text-base leading-8 text-slate-400 sm:text-lg">
@@ -295,7 +295,7 @@ export default function Home() {
 
                 <p className="mt-5 leading-8 text-slate-400">
                   I am an Information Technology graduate
-                  and aspiring Full Stack Developer with
+                  and aspiring Web Developer with
                   hands-on experience building and deploying
                   complete web applications.
                 </p>
@@ -421,7 +421,7 @@ export default function Home() {
                 </h2>
 
                 <p className="mx-auto mt-6 max-w-xl leading-8 text-slate-400">
-                  I am open to entry-level full stack developer
+                  I am open to entry-level web developer
                   opportunities and software development projects.
                   Explore my work or connect with me through email and LinkedIn.
                 </p>
